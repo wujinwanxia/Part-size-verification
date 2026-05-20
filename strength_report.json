@@ -1,0 +1,61 @@
+{
+  "report_info": {
+    "tool_name": "机械图纸零件强度校核工具",
+    "version": "1.0",
+    "total_parts": 2,
+    "total_checks": 2,
+    "safe_count": 1,
+    "unsafe_count": 1
+  },
+  "results": [
+    {
+      "part_id": "SHAFT-001",
+      "part_name": "传动轴",
+      "load_type": "torsion",
+      "stress_analysis": {
+        "max_normal_stress": 0.0,
+        "max_shear_stress": 11.79,
+        "equivalent_stress": 20.42,
+        "allowable_stress": 236.67,
+        "stress_distribution": {
+          "τ_t": 11.79
+        }
+      },
+      "safety_assessment": {
+        "safety_factor": 11.59,
+        "is_safe": true,
+        "utilization_ratio": 8.63,
+        "failure_mode": "扭转变形/剪切破坏"
+      },
+      "recommendations": [
+        "强度满足要求, 安全系数: 11.59",
+        "利用率偏低, 可考虑优化设计以减轻重量"
+      ]
+    },
+    {
+      "part_id": "BEAM-001",
+      "part_name": "悬臂梁",
+      "load_type": "bending",
+      "stress_analysis": {
+        "max_normal_stress": 169.09,
+        "max_shear_stress": 4.3,
+        "equivalent_stress": 169.26,
+        "allowable_stress": 230.0,
+        "stress_distribution": {
+          "σ_b": 169.09,
+          "τ_s": 4.3
+        }
+      },
+      "safety_assessment": {
+        "safety_factor": 1.36,
+        "is_safe": false,
+        "utilization_ratio": 73.59,
+        "failure_mode": "弯曲屈服/过大变形"
+      },
+      "recommendations": [
+        "安全系数不足 (实际: 1.36, 要求: 1.5)",
+        "主要失效模式: 屈服失效, 考虑提高材料强度等级"
+      ]
+    }
+  ]
+}

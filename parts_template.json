@@ -1,0 +1,44 @@
+{
+  "parts": [
+    {
+      "part_id": "PART001",
+      "part_name": "示例零件1",
+      "material_code": "Q235",
+      "geometry_type": "circular",
+      "safety_factor": 1.5,
+      "dimensions": {
+        "diameter": 50,
+        "inner_diameter": 30,
+        "length": 500
+      },
+      "loads": [
+        {
+          "load_type": "tension",
+          "force": 50000,
+          "location": "center"
+        }
+      ]
+    },
+    {
+      "part_id": "PART002",
+      "part_name": "示例零件2",
+      "material_code": "45钢",
+      "geometry_type": "rectangular",
+      "safety_factor": 1.5,
+      "dimensions": {
+        "width": 40,
+        "height": 80,
+        "thickness": 5,
+        "length": 1000
+      },
+      "loads": [
+        {
+          "load_type": "bending",
+          "force": 10000,
+          "moment": 1000000,
+          "location": "center"
+        }
+      ]
+    }
+  ]
+}
